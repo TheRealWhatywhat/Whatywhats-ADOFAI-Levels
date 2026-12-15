@@ -1,5 +1,5 @@
 # Whatywhat-curse-downloads
-Downloads for my curse levels, including but not limited to Eye Curses, Language Curses and Rating Curse Remakes. I will also include their sprites. 
+Downloads for my ADOFAI levels, currently just including curses and tutorial remixes.
 
 Included levels:
 
