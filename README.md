@@ -1,4 +1,4 @@
-# Whatywhat-curse-downloads
+# Whatywhat-ADOFAI-downloads
 Downloads for my ADOFAI levels, currently just including curses and tutorial remixes.
 
 Included levels:
